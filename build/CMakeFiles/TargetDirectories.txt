@@ -1,4 +1,0 @@
-/home/ashwin/sim/build/CMakeFiles/sim.dir
-/home/ashwin/sim/build/CMakeFiles/Simulation.dir
-/home/ashwin/sim/build/CMakeFiles/edit_cache.dir
-/home/ashwin/sim/build/CMakeFiles/rebuild_cache.dir
